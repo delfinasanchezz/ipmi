@@ -8,16 +8,16 @@ let frames2 = [];
 let offsets = [0, 0, 0];
 let imagenes = [];
 
-const BTN_SI    = { x: 250, y: 300, w: 100, h: 50, label: "SI" };
-const BTN_NO    = { x: 450, y: 300, w: 100, h: 50, label: "NO" };
-const BTN_AUTO   = { x: 200, y: 150, w: 400, h: 250 };
-const BTN_ACEPTAR = { x: 326, y:265, w:135, h:50, label: "aceptar"};
-const BTN_CHETO  = { x: 211,   y: 238,   w: 56 ,   h: 80  };
-const BTN_FEO  = { x: 586 ,   y: 248,   w: 60 ,   h: 80  };
-const BTN_JUGAR  = { x: 300, y: 330, w: 200, h: 60, label: "JUGAR" };
-const BTN_FENTANILO = { x: 350 , y: 117, w: 70, h:150};
-const BTN_PUERTASECRETA = {x: 598 , y: 149, w:60, h: 80};
-const BTN_REINICIAR = { x: 300, y: 233, w: 280, h: 60, label: "REINICIAR" };
+let btn_si    = { x: 250, y: 300, w: 100, h: 50, label: "si" };
+let btn_no    = { x: 450, y: 300, w: 100, h: 50, label: "no" };
+let btn_auto   = { x: 200, y: 150, w: 400, h: 250 };
+let btn_aceptar = { x: 326, y:265, w:135, h:50, label: "aceptar"};
+let btn_cheto  = { x: 211,   y: 238,   w: 56 ,   h: 80  };
+let btn_feo  = { x: 586 ,   y: 248,   w: 60 ,   h: 80  };
+let btn_jugar  = { x: 300, y: 330, w: 200, h: 60, label: "jugar" };
+let btn_fentanilo = { x: 350 , y: 117, w: 70, h:150};
+let btn_puerta_secreta = {x: 598 , y: 149, w:60, h: 80};
+let btn_reiniciar = { x: 300, y: 233, w: 280, h: 60, label: "reiniciar" };
   
 function preload() {
   miFuente = loadFont("data/FLATS.ttf");
@@ -63,17 +63,17 @@ function draw() {
     mostrarPantalla(pantalla);
   }
 
-  if (pantalla == 4 && (dentroDe(BTN_SI) || dentroDe(BTN_NO))) {
+  if (pantalla == 4 && (dentroDe(btn_si) || dentroDe(btn_no))) {
     cursor(HAND);
-  } else if (pantalla == 3 && dentroDe(BTN_AUTO)) {
+  } else if (pantalla == 3 && dentroDe(btn_auto)) {
     cursor(HAND);
-  } else if (pantalla == 9 && dentroDe(BTN_ACEPTAR)) {
+  } else if (pantalla == 9 && dentroDe(btn_aceptar)) {
     cursor(HAND);
-  } else if (pantalla == -1 && dentroDe(BTN_JUGAR)) {
+  } else if (pantalla == -1 && dentroDe(btn_jugar)) {
     cursor(HAND);
-  } else if (pantalla == 10 && (dentroDe(BTN_FEO) || dentroDe(BTN_CHETO))) {
+  } else if (pantalla == 10 && (dentroDe(btn_feo) || dentroDe(btn_cheto))) {
     cursor(HAND);
-  } else if (pantalla == 15 && dentroDe(BTN_FENTANILO) || dentroDe(BTN_PUERTASECRETA)) {
+  } else if (pantalla == 15 && dentroDe(btn_fentanilo) || dentroDe(btn_puerta_secreta)) {
     cursor(HAND);
   } else {
     cursor(ARROW);
@@ -93,7 +93,7 @@ function dibujarInicio() {
     textFont(miFuente2);
   textSize(35);
   text("La historia de un hombre y su auto", 400, 170);
-  dibujarBoton(BTN_JUGAR);
+  dibujarBoton(btn_jugar);
   textAlign(LEFT, BASELINE);
 }
 
