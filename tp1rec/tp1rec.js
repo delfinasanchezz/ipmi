@@ -101,7 +101,11 @@ function dibujarBoton(btn) {
   let hover = dentroDe(btn);
   strokeWeight(2);
   stroke(180);
-  fill(hover ? 255 : 220);
+  if (hover) {
+    fill(255);
+  } else {
+    fill(220);
+  }
   rect(btn.x, btn.y, btn.w, btn.h, 8);
 
   noStroke();
