@@ -109,7 +109,11 @@ function dibujarBoton(btn) {
   rect(btn.x, btn.y, btn.w, btn.h, 8);
 
   noStroke();
-  fill(hover ? 0 : 40);
+  if (hover) {
+    fill(0);
+  } else {
+    fill(40);
+  }
   textFont(miFuente);          
   textSize(40);
   textAlign(CENTER, CENTER);
