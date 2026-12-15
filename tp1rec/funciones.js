@@ -5,7 +5,7 @@ function dentroDe(btn) {
 }
 function mouseClicked() {
   if (pantalla == -1) {
-    if (dentroDe(BTN_JUGAR)) pantalla = 0;
+    if (dentroDe(btn_jugar)) pantalla = 0;
     return;
   }
   if (pantalla == 0) {
@@ -15,10 +15,10 @@ function mouseClicked() {
   } else if (pantalla == 2) {
     pantalla = 3;
   } else if (pantalla == 3) {
-    if (dentroDe(BTN_AUTO)) pantalla = 4;
+    if (dentroDe(btn_auto)) pantalla = 4;
   } else if (pantalla == 4) {
-    if (dentroDe(BTN_SI)) pantalla = 5;
-    else if (dentroDe(BTN_NO)) pantalla = 7;
+    if (dentroDe(btn_si)) pantalla = 5;
+    else if (dentroDe(btn_no)) pantalla = 7;
   } else if (pantalla == 7) {
     pantalla = 6;
   } else if (pantalla == 6) {
@@ -28,10 +28,10 @@ function mouseClicked() {
   } else if (pantalla == 8) {
     pantalla = 9;
   } else if (pantalla == 9) {
-    if (dentroDe(BTN_ACEPTAR)) pantalla = 10;
+    if (dentroDe(btn_aceptar)) pantalla = 10;
   } else if (pantalla == 10) {
-    if (dentroDe(BTN_CHETO)) pantalla = 11;
-    else if (dentroDe(BTN_FEO)) pantalla = 12;
+    if (dentroDe(btn_cheto)) pantalla = 11;
+    else if (dentroDe(btn_feo)) pantalla = 12;
   } else if (pantalla == 11) {
     pantalla = 13;
   } else if (pantalla == 12){
@@ -41,8 +41,8 @@ function mouseClicked() {
   }else if (pantalla ==14){
     pantalla = 15;
   }else if (pantalla== 15){
-    if(dentroDe(BTN_FENTANILO)) pantalla = 19;
-  else if (dentroDe(BTN_PUERTASECRETA)) pantalla = 20;
+    if(dentroDe(btn_fentanilo)) pantalla = 19;
+  else if (dentroDe(btn_puerta_secreta)) pantalla = 20;
   } else if (pantalla== 19){
   pantalla = 21;
  }else if (pantalla == 16 ){
@@ -52,15 +52,15 @@ function mouseClicked() {
  }else if (pantalla == 21){
  pantalla = 18;
  }else if (pantalla== 18){
-    if(dentroDe(BTN_REINICIAR)) pantalla = -1;
+    if(dentroDe(btn_reiniciar)) pantalla = -1;
  }else if (pantalla == 22){
  pantalla = 24;
  }else if (pantalla== 24){
-    if(dentroDe(BTN_REINICIAR)) pantalla = -1;
+    if(dentroDe(btn_reiniciar)) pantalla = -1;
  }else if (pantalla == 23){
  pantalla = 17;
 }else if (pantalla== 17){
-    if(dentroDe(BTN_REINICIAR)) pantalla = -1;
+    if(dentroDe(btn_reiniciar)) pantalla = -1;
 
 }
   
@@ -89,7 +89,7 @@ function mostrarPantalla(p) {
     mostrarTexto("Llegas a miami y encontras por facebook una publicacion para competir en una carrera");
   } else if (p == 9) {
     mostrarTexto("¿Aceptás participar en la carrera?");
-    mostrarBoton(BTN_ACEPTAR);
+    mostrarBoton(btn_aceptar);
   } else if (p == 10) {
     mostrarTexto ("Antes de la carrera queres salir de joda, tenes dos opciones");
   } else if (p ==11) { 
@@ -117,7 +117,7 @@ function mostrarPantalla(p) {
   } else if (p==24){
     mostrarTexto (" No importa, Ricardo compró el primer lugar y terminaste ganando.\n Bailas muy bien!");
   } if (p == 18 || p == 24 || p == 17) {
-  dibujarBoton(BTN_REINICIAR);
+  dibujarBoton(btn_reiniciar);
 }
 }
 function mostrarFondo(numero) {
@@ -158,6 +158,6 @@ function mostrarBoton(btn) {
 
 
 function mostrarBotonesSiNo() {
-  mostrarBoton(BTN_SI);
-  mostrarBoton(BTN_NO);
+  mostrarBoton(btn_si);
+  mostrarBoton(btn_no);
 }
